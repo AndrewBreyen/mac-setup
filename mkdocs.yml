@@ -8,8 +8,7 @@ nav:
       - "Command Line": "setup/commandline.md"
   - iOS:
       - "iOS": "iOS/ios.md"
-  - zRepo Troubleshooting:
-      - "Repo Troubleshooting": "setup/repo-troubleshooting.md"
+  - Attributions: attributions.md
 theme:
   name: material
   logo: img/laptop.png
@@ -43,8 +42,8 @@ markdown_extensions:
   - attr_list
   - def_list
   - pymdownx.emoji:
-      emoji_index: !!python/name:materialx.emoji.twemoji
-      emoji_generator: !!python/name:materialx.emoji.to_svg
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - pymdownx.details
   - pymdownx.tasklist:
       custom_checkbox: true

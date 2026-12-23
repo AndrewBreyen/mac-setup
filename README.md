@@ -15,12 +15,12 @@ This wiki is built with [MkDocs](https://www.mkdocs.org/).
 Install requirements:
 `pip install -r requirements.txt`
 
-### Host Server:
+### Host Server
 
 `mkdocs serve`  
 Page will be hosted on your local machine at URL [http://localhost:8000/](http://localhost:8000/)
 
-### Deployments:
+### Deployments
 
 Github Actions automatically deploys changes made to the `main` branch.
 `mkdocs gh-deploy`
